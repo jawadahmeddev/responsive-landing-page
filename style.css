@@ -1,0 +1,23 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; scroll-behavior: smooth; }
+
+/* Navigation */
+.nav{position: fixed;top: 0;width: 100%;background:rgba(0,0,0,0.85);padding: 12px;text-align: center;word-spacing: 10px;font-weight: bold;}
+.nav__link{color: #fff;margin: 0;text-decoration: none;font-family: sans-serif;transition: 0.3s;}
+.nav__link:hover{color:#667eea}
+
+
+/* hero section */
+.herosection{height: 100vh;display: flex;flex-direction: column;justify-content: center;align-items: center;text-align: center;background:linear-gradient(135deg,#667eea,#764ba2);color: #fff;}
+.herosection__title{font-size: 3rem;margin-bottom: 15px;}
+.herosection__text{font-size: 1.5rem;margin-bottom: 25px;max-width: 1000px;}
+.herosection__btn{border: none;border-radius: 20px;font-size: 1rem;padding: 12px 15px;background:linear-gradient(90deg,#ff6b6b,#f06595) ;color: #fff;transition: 2s;cursor: pointer;}
+.herosection__btn:hover{opacity: 0.85;}
+
+/* section */
+.section{padding: 50px 20px; text-align: center;opacity: 0;transform: translateY(30px);transition: 1s;font-size: 1.3rem;}
+.section--show{opacity: 1;transform: translateY(0);}
+.section--alt{background: #fff;}
+
+/* footer */
+.footer{background: #111;color: #fff;text-align: center;padding: 15px;}
